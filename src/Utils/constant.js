@@ -1,0 +1,5 @@
+export const logo_url = "https://png.pngtree.com/png-clipart/20220628/original/pngtree-food-logo-png-image_8239850.png"
+export const home_Res = "https://corsproxy.io/?url=https://www.swiggy.com/dapi/restaurants/list/v5?lat=18.969539&lng=72.819329&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING"
+export const error_img = "https://media.istockphoto.com/id/1415203156/cs/vektor/chybov%C3%A1-str%C3%A1nka-str%C3%A1nka-nenalezena-vektorov%C3%A1-ikona-v-n%C3%A1vrhu-stylu-%C4%8D%C3%A1ry-izolovan%C3%A1-na-b%C3%ADl%C3%A9m.jpg?s=612x612&w=0&k=20&c=0tDYbBX0dMvLifH9KXdgVWgDL--kA-cOiRpowEUdxe0="
+export const nodata_found = "https://cdni.iconscout.com/illustration/premium/thumb/employee-is-unable-to-find-sensitive-data-illustration-svg-download-png-8062128.png"
+export const res_detail = "https://corsproxy.io/?url=https://www.swiggy.com/dapi/menu/pl?page-type=REGULAR_MENU&complete-menu=true&lat=19.2004765&lng=72.8736892&restaurantId=786599&catalog_qa=undefined&submitAction=ENTER";

@@ -1,0 +1,30 @@
+{
+  "name": "reactjsnew",
+  "version": "1.0.0",
+  "description": "React js learning",
+  "keywords": [
+    "React"
+  ],
+  "license": "ISC",
+  "author": "Prasad Pawar",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "build parcel index.html",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.1",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-router-dom": "^6.28.0",
+    "tailwindcss": "^4.3.1",
+    "tw-shimmer": "^0.4.11"
+  },
+  "browserlist": [
+    "last 2 versions"
+  ]
+}
